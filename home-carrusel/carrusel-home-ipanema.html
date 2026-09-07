@@ -18,7 +18,7 @@
   </div>
 
   <div class="lelas-video-shop__track" tabindex="0" aria-label="Videos y productos LELAS">
-    <article class="lelas-video-card">
+    <article class="lelas-video-card" data-lelas-order="5">
       <div class="lelas-video-card__media">
         <video autoplay muted loop playsinline preload="metadata" aria-label="Video de la Texana Cala">
           <source src="https://raw.githubusercontent.com/lelasshoes/lelas-videos/main/home-carrusel/texana-cala.mp4" type="video/mp4">
@@ -35,7 +35,7 @@
       </a>
     </article>
 
-    <article class="lelas-video-card">
+    <article class="lelas-video-card" data-lelas-order="4">
       <div class="lelas-video-card__media">
         <video autoplay muted loop playsinline preload="metadata" aria-label="Video del Borcego Jujuy">
           <source src="https://raw.githubusercontent.com/lelasshoes/lelas-videos/main/home-carrusel/borcego-jujuy.mp4" type="video/mp4">
@@ -52,7 +52,7 @@
       </a>
     </article>
 
-    <article class="lelas-video-card">
+    <article class="lelas-video-card" data-lelas-order="6">
       <div class="lelas-video-card__media">
         <video autoplay muted loop playsinline preload="metadata" aria-label="Video de botas impermeables">
           <source src="https://raw.githubusercontent.com/lelasshoes/lelas-videos/main/home-carrusel/botas-impermeables.mp4" type="video/mp4">
@@ -69,7 +69,7 @@
       </a>
     </article>
 
-    <article class="lelas-video-card">
+    <article class="lelas-video-card" data-lelas-order="2">
       <div class="lelas-video-card__media">
         <video autoplay muted loop playsinline preload="metadata" aria-label="Video de borcegos, botas y texanas">
           <source src="https://raw.githubusercontent.com/lelasshoes/lelas-videos/main/home-carrusel/borcegos-botas-texanas.mp4" type="video/mp4">
@@ -86,7 +86,7 @@
       </a>
     </article>
 
-    <article class="lelas-video-card">
+    <article class="lelas-video-card" data-lelas-order="3">
       <div class="lelas-video-card__media">
         <video autoplay muted loop playsinline preload="metadata" aria-label="Video de Pantubotas Catu">
           <source src="https://raw.githubusercontent.com/lelasshoes/lelas-videos/main/home-carrusel/pantubotas.mp4" type="video/mp4">
@@ -103,7 +103,7 @@
       </a>
     </article>
 
-    <article class="lelas-video-card">
+    <article class="lelas-video-card" data-lelas-order="1">
       <div class="lelas-video-card__media">
         <video autoplay muted loop playsinline preload="metadata" aria-label="Video de la sandalia Ceci">
           <source src="https://raw.githubusercontent.com/lelasshoes/lelas-videos/main/home-carrusel/ceci.mp4" type="video/mp4">
@@ -219,6 +219,13 @@
     scroll-snap-align: start;
   }
 
+  .lelas-video-card[data-lelas-order="1"] { order: 1; }
+  .lelas-video-card[data-lelas-order="2"] { order: 2; }
+  .lelas-video-card[data-lelas-order="3"] { order: 3; }
+  .lelas-video-card[data-lelas-order="4"] { order: 4; }
+  .lelas-video-card[data-lelas-order="5"] { order: 5; }
+  .lelas-video-card[data-lelas-order="6"] { order: 6; }
+
   .lelas-video-card__media {
     position: relative;
     overflow: hidden;
@@ -314,6 +321,10 @@
     section.dataset.ready = 'true';
 
     const track = section.querySelector('.lelas-video-shop__track');
+    [...track.children]
+      .sort((firstCard, secondCard) => Number(firstCard.dataset.lelasOrder) - Number(secondCard.dataset.lelasOrder))
+      .forEach((card) => track.appendChild(card));
+
     const videos = [...section.querySelectorAll('video')];
 
     section.querySelectorAll('[data-lelas-direction]').forEach((button) => {
