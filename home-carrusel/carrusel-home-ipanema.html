@@ -1,371 +1,1451 @@
-<!-- CARRUSEL DE VIDEOS LELAS · HOME IPANEMA -->
-<section class="lelas-video-shop" aria-labelledby="lelas-video-shop-title">
-  <div class="lelas-video-shop__header">
-    <div>
-      <p class="lelas-video-shop__eyebrow">LELAS EN MOVIMIENTO</p>
-      <h2 id="lelas-video-shop-title">Mirá cómo quedan</h2>
-      <p class="lelas-video-shop__intro">Dale play, descubrí tus favoritos y tocá el producto para comprar.</p>
+<!-- =========================================
+     CARRUSEL LELAS · LOS MÁS ELEGIDOS
+     ORDEN CORRECTO:
+
+     1. Ceci
+     2. Borcegos, botas y texanas
+     3. Pantubota Catu
+     4. Borcego Jujuy
+     5. Texana Cala
+     6. Botas impermeables
+
+     IMPORTANTE:
+     VIDEO + PRODUCTO + URL + IMAGEN
+     están unidos dentro de cada bloque.
+========================================= -->
+
+<section class="lelas-home-carousel" aria-labelledby="lelas-carousel-title">
+
+  <div class="lelas-carousel-header">
+
+    <div class="lelas-carousel-title-wrap">
+      <p class="lelas-carousel-kicker">LOS MÁS ELEGIDOS</p>
+
+      <h2 id="lelas-carousel-title">
+        Elegí tu próximo par
+      </h2>
+
+      <p class="lelas-carousel-subtitle">
+        Tocá, elegí tu calzado y listo. <strong>10% OFF pagando por transferencia.</strong>
+      </p>
     </div>
 
-    <div class="lelas-video-shop__arrows" aria-label="Controles del carrusel">
-      <button class="lelas-video-shop__arrow" type="button" data-lelas-direction="prev" aria-label="Ver videos anteriores">
-        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m15 18-6-6 6-6"/></svg>
+    <div class="lelas-carousel-arrows">
+      <button
+        class="lelas-carousel-arrow"
+        type="button"
+        data-direction="prev"
+        aria-label="Productos anteriores"
+      >
+        <svg viewBox="0 0 24 24">
+          <path d="m15 18-6-6 6-6"/>
+        </svg>
       </button>
-      <button class="lelas-video-shop__arrow" type="button" data-lelas-direction="next" aria-label="Ver más videos">
-        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg>
+
+      <button
+        class="lelas-carousel-arrow"
+        type="button"
+        data-direction="next"
+        aria-label="Más productos"
+      >
+        <svg viewBox="0 0 24 24">
+          <path d="m9 18 6-6-6-6"/>
+        </svg>
       </button>
     </div>
+
   </div>
 
-  <div class="lelas-video-shop__track" tabindex="0" aria-label="Videos y productos LELAS">
-    <article class="lelas-video-card" data-lelas-order="5">
-      <div class="lelas-video-card__media">
-        <video autoplay muted loop playsinline preload="metadata" aria-label="Video de la Texana Cala">
-          <source src="https://raw.githubusercontent.com/lelasshoes/lelas-videos/main/home-carrusel/texana-cala.mp4" type="video/mp4">
+
+  <div class="lelas-carousel-track" tabindex="0">
+
+
+    <!-- =====================================
+         1 · CECI
+    ====================================== -->
+    <article class="lelas-product-card">
+
+      <div class="lelas-video-wrap">
+
+        <video
+          autoplay
+          muted
+          loop
+          playsinline
+          preload="metadata"
+          aria-label="Video Sandalias Ceci"
+        >
+          <source
+            src="https://raw.githubusercontent.com/lelasshoes/lelas-videos/main/home-carrusel/ceci.mp4"
+            type="video/mp4"
+          >
         </video>
-        <button class="lelas-video-card__sound" type="button" aria-label="Activar sonido" aria-pressed="false">
-          <span class="lelas-icon lelas-icon--muted" aria-hidden="true">×</span>
-          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M11 5 6.5 9H3v6h3.5l4.5 4V5Z"/><path d="M15.5 9.5a4 4 0 0 1 0 5"/><path d="M18 7a7 7 0 0 1 0 10"/></svg>
+
+        <span class="lelas-promo-badge lelas-promo-badge--pink">
+          LLEVÁ 2 Y PAGÁ 1
+        </span>
+
+        <button
+          class="lelas-sound-button"
+          type="button"
+          aria-label="Activar sonido"
+          aria-pressed="false"
+        >
+          <svg viewBox="0 0 24 24">
+            <path d="M11 5 6.5 9H3v6h3.5l4.5 4V5Z"/>
+            <path d="M15.5 9.5a4 4 0 0 1 0 5"/>
+            <path d="M18 7a7 7 0 0 1 0 10"/>
+          </svg>
         </button>
+
       </div>
-      <a class="lelas-product" href="https://lelasshoes.com/productos/texana-cala/" aria-label="Ver Texana Cala">
-        <img src="https://acdn-us.mitiendanube.com/stores/005/617/986/products/132-450f0cb8863c1d035b17728228468122-100-0.webp" alt="Texana Cala" loading="lazy">
-        <span class="lelas-product__copy"><strong>Texana Cala</strong><small>VER PRODUCTO</small></span>
-        <span class="lelas-product__go" aria-hidden="true">→</span>
+
+
+      <a
+        class="lelas-product-info"
+        href="https://lelasshoes.com/productos/ceci/"
+      >
+
+        <img
+          src="https://acdn-us.mitiendanube.com/stores/005/617/986/products/historia-de-instagram-producto-con-precio-simple-fotografico-beige-y-rosa-1-8c87a8dd10186a303217721400520213-100-0.webp"
+          alt="Sandalias Ceci"
+          loading="lazy"
+        >
+
+        <div class="lelas-product-data">
+
+          <strong>Sandalias Ceci</strong>
+
+          <div class="lelas-price-row">
+            <span class="lelas-price">$68.990</span>
+          </div>
+
+          <small>
+            LLEVÁ 2 Y PAGÁ 1
+          </small>
+
+        </div>
+
+        <span class="lelas-product-arrow">
+          →
+        </span>
+
       </a>
+
     </article>
 
-    <article class="lelas-video-card" data-lelas-order="4">
-      <div class="lelas-video-card__media">
-        <video autoplay muted loop playsinline preload="metadata" aria-label="Video del Borcego Jujuy">
-          <source src="https://raw.githubusercontent.com/lelasshoes/lelas-videos/main/home-carrusel/borcego-jujuy.mp4" type="video/mp4">
+
+
+    <!-- =====================================
+         2 · BORCEGOS, BOTAS Y TEXANAS
+    ====================================== -->
+    <article class="lelas-product-card">
+
+      <div class="lelas-video-wrap">
+
+        <video
+          autoplay
+          muted
+          loop
+          playsinline
+          preload="metadata"
+          aria-label="Video de borcegos, botas y texanas"
+        >
+          <source
+            src="https://raw.githubusercontent.com/lelasshoes/lelas-videos/main/home-carrusel/borcegos-botas-texanas.mp4"
+            type="video/mp4"
+          >
         </video>
-        <button class="lelas-video-card__sound" type="button" aria-label="Activar sonido" aria-pressed="false">
-          <span class="lelas-icon lelas-icon--muted" aria-hidden="true">×</span>
-          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M11 5 6.5 9H3v6h3.5l4.5 4V5Z"/><path d="M15.5 9.5a4 4 0 0 1 0 5"/><path d="M18 7a7 7 0 0 1 0 10"/></svg>
+
+        <span class="lelas-promo-badge">
+          DESDE $69.990
+        </span>
+
+        <button
+          class="lelas-sound-button"
+          type="button"
+          aria-label="Activar sonido"
+          aria-pressed="false"
+        >
+          <svg viewBox="0 0 24 24">
+            <path d="M11 5 6.5 9H3v6h3.5l4.5 4V5Z"/>
+            <path d="M15.5 9.5a4 4 0 0 1 0 5"/>
+            <path d="M18 7a7 7 0 0 1 0 10"/>
+          </svg>
         </button>
+
       </div>
-      <a class="lelas-product" href="https://lelasshoes.com/productos/borcego-jujuy/" aria-label="Ver Borcego Jujuy">
-        <img src="https://acdn-us.mitiendanube.com/stores/005/617/986/products/282-ca23e2026eab6a17e817728234578925-100-0.webp" alt="Borcego Jujuy" loading="lazy">
-        <span class="lelas-product__copy"><strong>Borcego Jujuy</strong><small>VER PRODUCTO</small></span>
-        <span class="lelas-product__go" aria-hidden="true">→</span>
+
+
+      <a
+        class="lelas-product-info"
+        href="https://lelasshoes.com/borcegos-botas-y-texanas/"
+      >
+
+        <img
+          src="https://acdn-us.mitiendanube.com/stores/005/617/986/products/282-ca23e2026eab6a17e817728234578925-100-0.webp"
+          alt="Borcegos, botas y texanas LELAS"
+          loading="lazy"
+        >
+
+        <div class="lelas-product-data">
+
+          <strong>Borcegos, botas y texanas</strong>
+
+          <div class="lelas-price-row">
+            <span class="lelas-price">Desde $69.990</span>
+          </div>
+
+          <small>
+            VER COLECCIÓN
+          </small>
+
+        </div>
+
+        <span class="lelas-product-arrow">
+          →
+        </span>
+
       </a>
+
     </article>
 
-    <article class="lelas-video-card" data-lelas-order="6">
-      <div class="lelas-video-card__media">
-        <video autoplay muted loop playsinline preload="metadata" aria-label="Video de botas impermeables">
-          <source src="https://raw.githubusercontent.com/lelasshoes/lelas-videos/main/home-carrusel/botas-impermeables.mp4" type="video/mp4">
+
+
+    <!-- =====================================
+         3 · PANTUBOTA CATU
+    ====================================== -->
+    <article class="lelas-product-card">
+
+      <div class="lelas-video-wrap">
+
+        <video
+          autoplay
+          muted
+          loop
+          playsinline
+          preload="metadata"
+          aria-label="Video Pantubota Catu"
+        >
+          <source
+            src="https://raw.githubusercontent.com/lelasshoes/lelas-videos/main/home-carrusel/pantubotas.mp4"
+            type="video/mp4"
+          >
         </video>
-        <button class="lelas-video-card__sound" type="button" aria-label="Activar sonido" aria-pressed="false">
-          <span class="lelas-icon lelas-icon--muted" aria-hidden="true">×</span>
-          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M11 5 6.5 9H3v6h3.5l4.5 4V5Z"/><path d="M15.5 9.5a4 4 0 0 1 0 5"/><path d="M18 7a7 7 0 0 1 0 10"/></svg>
+
+        <span class="lelas-promo-badge lelas-promo-badge--pink">
+          50% OFF 2DA UNIDAD
+        </span>
+
+        <button
+          class="lelas-sound-button"
+          type="button"
+          aria-label="Activar sonido"
+          aria-pressed="false"
+        >
+          <svg viewBox="0 0 24 24">
+            <path d="M11 5 6.5 9H3v6h3.5l4.5 4V5Z"/>
+            <path d="M15.5 9.5a4 4 0 0 1 0 5"/>
+            <path d="M18 7a7 7 0 0 1 0 10"/>
+          </svg>
         </button>
+
       </div>
-      <a class="lelas-product" href="https://lelasshoes.com/botas-de-lluvia/" aria-label="Ver botas impermeables">
-        <img src="https://acdn-us.mitiendanube.com/stores/005/617/986/products/freepik__hasselblad-medium-format-fashion-photograph-shot-o__95395-890aeeb567e9ccc68a17767877335378-1024-1024.webp" alt="Botas impermeables LELAS" loading="lazy">
-        <span class="lelas-product__copy"><strong>Botas impermeables</strong><small>VER COLECCIÓN</small></span>
-        <span class="lelas-product__go" aria-hidden="true">→</span>
+
+
+      <a
+        class="lelas-product-info"
+        href="https://lelasshoes.com/productos/pantubota-catu/"
+      >
+
+        <img
+          src="https://acdn-us.mitiendanube.com/stores/005/617/986/products/magnific_haceme-esta-imagen-en-45-_swkqrkxl8e-bd19349e77e9d015c317836907189996-100-0.webp"
+          alt="Pantubota Catu"
+          loading="lazy"
+        >
+
+        <div class="lelas-product-data">
+
+          <strong>Pantubota Catu</strong>
+
+          <div class="lelas-price-row">
+
+            <span class="lelas-old-price">
+              $89.985
+            </span>
+
+            <span class="lelas-price">
+              $53.990
+            </span>
+
+          </div>
+
+          <small>
+            50% OFF EN LA 2DA UNIDAD
+          </small>
+
+        </div>
+
+        <span class="lelas-product-arrow">
+          →
+        </span>
+
       </a>
+
     </article>
 
-    <article class="lelas-video-card" data-lelas-order="2">
-      <div class="lelas-video-card__media">
-        <video autoplay muted loop playsinline preload="metadata" aria-label="Video de borcegos, botas y texanas">
-          <source src="https://raw.githubusercontent.com/lelasshoes/lelas-videos/main/home-carrusel/borcegos-botas-texanas.mp4" type="video/mp4">
+
+
+    <!-- =====================================
+         4 · BORCEGO JUJUY
+    ====================================== -->
+    <article class="lelas-product-card">
+
+      <div class="lelas-video-wrap">
+
+        <video
+          autoplay
+          muted
+          loop
+          playsinline
+          preload="metadata"
+          aria-label="Video Borcego Jujuy"
+        >
+          <source
+            src="https://raw.githubusercontent.com/lelasshoes/lelas-videos/main/home-carrusel/borcego-jujuy.mp4"
+            type="video/mp4"
+          >
         </video>
-        <button class="lelas-video-card__sound" type="button" aria-label="Activar sonido" aria-pressed="false">
-          <span class="lelas-icon lelas-icon--muted" aria-hidden="true">×</span>
-          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M11 5 6.5 9H3v6h3.5l4.5 4V5Z"/><path d="M15.5 9.5a4 4 0 0 1 0 5"/><path d="M18 7a7 7 0 0 1 0 10"/></svg>
+
+        <span class="lelas-promo-badge">
+          38% OFF
+        </span>
+
+        <button
+          class="lelas-sound-button"
+          type="button"
+          aria-label="Activar sonido"
+          aria-pressed="false"
+        >
+          <svg viewBox="0 0 24 24">
+            <path d="M11 5 6.5 9H3v6h3.5l4.5 4V5Z"/>
+            <path d="M15.5 9.5a4 4 0 0 1 0 5"/>
+            <path d="M18 7a7 7 0 0 1 0 10"/>
+          </svg>
         </button>
+
       </div>
-      <a class="lelas-product" href="https://lelasshoes.com/borcegos-botas-y-texanas/" aria-label="Ver borcegos, botas y texanas">
-        <img src="https://acdn-us.mitiendanube.com/stores/005/617/986/products/282-ca23e2026eab6a17e817728234578925-100-0.webp" alt="Borcegos, botas y texanas LELAS" loading="lazy">
-        <span class="lelas-product__copy"><strong>Borcegos, botas y texanas</strong><small>VER COLECCIÓN</small></span>
-        <span class="lelas-product__go" aria-hidden="true">→</span>
+
+
+      <a
+        class="lelas-product-info"
+        href="https://lelasshoes.com/productos/borcego-jujuy/"
+      >
+
+        <img
+          src="https://acdn-us.mitiendanube.com/stores/005/617/986/products/282-ca23e2026eab6a17e817728234578925-100-0.webp"
+          alt="Borcego Jujuy"
+          loading="lazy"
+        >
+
+        <div class="lelas-product-data">
+
+          <strong>Borcego Jujuy</strong>
+
+          <div class="lelas-price-row">
+
+            <span class="lelas-old-price">
+              $112.488
+            </span>
+
+            <span class="lelas-price">
+              $69.990
+            </span>
+
+          </div>
+
+          <small>
+            38% OFF
+          </small>
+
+        </div>
+
+        <span class="lelas-product-arrow">
+          →
+        </span>
+
       </a>
+
     </article>
 
-    <article class="lelas-video-card" data-lelas-order="3">
-      <div class="lelas-video-card__media">
-        <video autoplay muted loop playsinline preload="metadata" aria-label="Video de Pantubotas Catu">
-          <source src="https://raw.githubusercontent.com/lelasshoes/lelas-videos/main/home-carrusel/pantubotas.mp4" type="video/mp4">
+
+
+    <!-- =====================================
+         5 · TEXANA CALA
+    ====================================== -->
+    <article class="lelas-product-card">
+
+      <div class="lelas-video-wrap">
+
+        <video
+          autoplay
+          muted
+          loop
+          playsinline
+          preload="metadata"
+          aria-label="Video Texana Cala"
+        >
+          <source
+            src="https://raw.githubusercontent.com/lelasshoes/lelas-videos/main/home-carrusel/texana-cala.mp4"
+            type="video/mp4"
+          >
         </video>
-        <button class="lelas-video-card__sound" type="button" aria-label="Activar sonido" aria-pressed="false">
-          <span class="lelas-icon lelas-icon--muted" aria-hidden="true">×</span>
-          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M11 5 6.5 9H3v6h3.5l4.5 4V5Z"/><path d="M15.5 9.5a4 4 0 0 1 0 5"/><path d="M18 7a7 7 0 0 1 0 10"/></svg>
+
+        <span class="lelas-promo-badge">
+          38% OFF
+        </span>
+
+        <button
+          class="lelas-sound-button"
+          type="button"
+          aria-label="Activar sonido"
+          aria-pressed="false"
+        >
+          <svg viewBox="0 0 24 24">
+            <path d="M11 5 6.5 9H3v6h3.5l4.5 4V5Z"/>
+            <path d="M15.5 9.5a4 4 0 0 1 0 5"/>
+            <path d="M18 7a7 7 0 0 1 0 10"/>
+          </svg>
         </button>
+
       </div>
-      <a class="lelas-product" href="https://lelasshoes.com/productos/pantubota-catu/" aria-label="Ver Pantubota Catu">
-        <img src="https://acdn-us.mitiendanube.com/stores/005/617/986/products/magnific_haceme-esta-imagen-en-45-_swkqrkxl8e-bd19349e77e9d015c317836907189996-100-0.webp" alt="Pantubota Catu" loading="lazy">
-        <span class="lelas-product__copy"><strong>Pantubota Catu</strong><small>VER PRODUCTO</small></span>
-        <span class="lelas-product__go" aria-hidden="true">→</span>
+
+
+      <a
+        class="lelas-product-info"
+        href="https://lelasshoes.com/productos/texana-cala/"
+      >
+
+        <img
+          src="https://acdn-us.mitiendanube.com/stores/005/617/986/products/132-450f0cb8863c1d035b17728228468122-100-0.webp"
+          alt="Texana Cala"
+          loading="lazy"
+        >
+
+        <div class="lelas-product-data">
+
+          <strong>Texana Cala</strong>
+
+          <div class="lelas-price-row">
+
+            <span class="lelas-old-price">
+              $112.488
+            </span>
+
+            <span class="lelas-price">
+              $69.990
+            </span>
+
+          </div>
+
+          <small>
+            38% OFF
+          </small>
+
+        </div>
+
+        <span class="lelas-product-arrow">
+          →
+        </span>
+
       </a>
+
     </article>
 
-    <article class="lelas-video-card" data-lelas-order="1">
-      <div class="lelas-video-card__media">
-        <video autoplay muted loop playsinline preload="metadata" aria-label="Video de la sandalia Ceci">
-          <source src="https://raw.githubusercontent.com/lelasshoes/lelas-videos/main/home-carrusel/ceci.mp4" type="video/mp4">
+
+
+    <!-- =====================================
+         6 · BOTAS IMPERMEABLES
+    ====================================== -->
+    <article class="lelas-product-card">
+
+      <div class="lelas-video-wrap">
+
+        <video
+          autoplay
+          muted
+          loop
+          playsinline
+          preload="metadata"
+          aria-label="Video Botas Impermeables"
+        >
+          <source
+            src="https://raw.githubusercontent.com/lelasshoes/lelas-videos/main/home-carrusel/botas-impermeables.mp4"
+            type="video/mp4"
+          >
         </video>
-        <span class="lelas-video-card__new">NUEVO</span>
-        <button class="lelas-video-card__sound" type="button" aria-label="Activar sonido" aria-pressed="false">
-          <span class="lelas-icon lelas-icon--muted" aria-hidden="true">×</span>
-          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M11 5 6.5 9H3v6h3.5l4.5 4V5Z"/><path d="M15.5 9.5a4 4 0 0 1 0 5"/><path d="M18 7a7 7 0 0 1 0 10"/></svg>
+
+        <span class="lelas-promo-badge lelas-promo-badge--pink">
+          2X1 🔥
+        </span>
+
+        <button
+          class="lelas-sound-button"
+          type="button"
+          aria-label="Activar sonido"
+          aria-pressed="false"
+        >
+          <svg viewBox="0 0 24 24">
+            <path d="M11 5 6.5 9H3v6h3.5l4.5 4V5Z"/>
+            <path d="M15.5 9.5a4 4 0 0 1 0 5"/>
+            <path d="M18 7a7 7 0 0 1 0 10"/>
+          </svg>
         </button>
+
       </div>
-      <a class="lelas-product" href="https://lelasshoes.com/productos/ceci/" aria-label="Ver Sandalias Ceci">
-        <img src="https://acdn-us.mitiendanube.com/stores/005/617/986/products/historia-de-instagram-producto-con-precio-simple-fotografico-beige-y-rosa-1-8c87a8dd10186a303217721400520213-100-0.webp" alt="Sandalias Ceci" loading="lazy">
-        <span class="lelas-product__copy"><strong>Sandalias Ceci</strong><small>VER PRODUCTO</small></span>
-        <span class="lelas-product__go" aria-hidden="true">→</span>
+
+
+      <a
+        class="lelas-product-info"
+        href="https://lelasshoes.com/botas-de-lluvia/"
+      >
+
+        <img
+          src="https://acdn-us.mitiendanube.com/stores/005/617/986/products/freepik__hasselblad-medium-format-fashion-photograph-shot-o__95395-890aeeb567e9ccc68a17767877335378-1024-1024.webp"
+          alt="Botas impermeables LELAS"
+          loading="lazy"
+        >
+
+        <div class="lelas-product-data">
+
+          <strong>Botas impermeables</strong>
+
+          <div class="lelas-price-row">
+            <span class="lelas-price">
+              Desde $54.990
+            </span>
+          </div>
+
+          <small>
+            LLEVÁ 2 Y PAGÁ 1
+          </small>
+
+        </div>
+
+        <span class="lelas-product-arrow">
+          →
+        </span>
+
       </a>
+
     </article>
+
+
   </div>
+
 </section>
 
+
 <style>
-  .lelas-video-shop,
-  .lelas-video-shop * { box-sizing: border-box; }
 
-  .lelas-video-shop {
-    --lelas-ink: #261d1b;
-    --lelas-soft: #f5efeb;
-    --lelas-accent: #d7a6a0;
-    --lelas-line: rgba(38, 29, 27, .12);
-    width: 100%;
-    max-width: 1480px;
-    margin: 0 auto;
-    padding: 54px clamp(20px, 4vw, 64px) 58px;
-    color: var(--lelas-ink);
-    font-family: inherit;
+/* =========================================
+   BASE
+========================================= */
+
+.lelas-home-carousel,
+.lelas-home-carousel * {
+  box-sizing: border-box;
+}
+
+.lelas-home-carousel {
+
+  --lelas-dark: #261d1b;
+  --lelas-pink: #d7a6a0;
+  --lelas-pink-dark: #b9827b;
+  --lelas-cream: #f5efeb;
+  --lelas-border: rgba(38,29,27,.12);
+
+  width: 100%;
+  max-width: 1480px;
+
+  margin: 0 auto;
+
+  padding:
+    48px
+    clamp(18px,4vw,64px)
+    54px;
+
+  color: var(--lelas-dark);
+
+  font-family: inherit;
+}
+
+
+/* =========================================
+   HEADER
+========================================= */
+
+.lelas-carousel-header {
+
+  display: flex;
+
+  align-items: flex-end;
+
+  justify-content: space-between;
+
+  gap: 24px;
+
+  margin-bottom: 24px;
+}
+
+
+.lelas-carousel-kicker {
+
+  margin: 0 0 7px;
+
+  font-size: 11px;
+
+  font-weight: 800;
+
+  letter-spacing: .18em;
+
+  color: var(--lelas-pink-dark);
+}
+
+
+.lelas-carousel-title-wrap h2 {
+
+  margin: 0;
+
+  font-size:
+    clamp(28px,4vw,46px);
+
+  font-weight: 500;
+
+  line-height: 1;
+
+  letter-spacing: -.04em;
+}
+
+
+.lelas-carousel-subtitle {
+
+  margin:
+    11px
+    0
+    0;
+
+  max-width: 580px;
+
+  font-size: 14px;
+
+  line-height: 1.45;
+
+  color: rgba(38,29,27,.68);
+}
+
+
+.lelas-carousel-subtitle strong {
+
+  color: var(--lelas-dark);
+
+  font-weight: 700;
+}
+
+
+/* =========================================
+   FLECHAS
+========================================= */
+
+.lelas-carousel-arrows {
+
+  display: flex;
+
+  gap: 9px;
+}
+
+
+.lelas-carousel-arrow {
+
+  display: grid;
+
+  width: 44px;
+
+  height: 44px;
+
+  padding: 0;
+
+  place-items: center;
+
+  color: var(--lelas-dark);
+
+  background: #fff;
+
+  border:
+    1px
+    solid
+    var(--lelas-border);
+
+  border-radius: 50%;
+
+  cursor: pointer;
+
+  transition:
+    background .2s ease,
+    transform .2s ease;
+}
+
+
+.lelas-carousel-arrow:hover {
+
+  background: var(--lelas-cream);
+
+  transform: translateY(-1px);
+}
+
+
+.lelas-carousel-arrow svg {
+
+  width: 20px;
+
+  fill: none;
+
+  stroke: currentColor;
+
+  stroke-width: 1.7;
+}
+
+
+/* =========================================
+   TRACK
+========================================= */
+
+.lelas-carousel-track {
+
+  display: grid;
+
+  grid-auto-flow: column;
+
+  grid-auto-columns:
+    minmax(
+      245px,
+      calc((100% - 54px) / 4)
+    );
+
+  gap: 18px;
+
+  overflow-x: auto;
+
+  padding:
+    2px
+    2px
+    15px;
+
+  scroll-behavior: smooth;
+
+  scroll-snap-type: x mandatory;
+
+  scrollbar-width: thin;
+
+  scrollbar-color:
+    var(--lelas-pink)
+    transparent;
+
+  overscroll-behavior-inline: contain;
+}
+
+
+.lelas-carousel-track::-webkit-scrollbar {
+
+  height: 4px;
+}
+
+
+.lelas-carousel-track::-webkit-scrollbar-track {
+
+  background: transparent;
+}
+
+
+.lelas-carousel-track::-webkit-scrollbar-thumb {
+
+  background: var(--lelas-pink);
+
+  border-radius: 20px;
+}
+
+
+/* =========================================
+   CARD
+========================================= */
+
+.lelas-product-card {
+
+  min-width: 0;
+
+  overflow: hidden;
+
+  background: #fff;
+
+  border:
+    1px
+    solid
+    var(--lelas-border);
+
+  border-radius: 20px;
+
+  box-shadow:
+    0
+    8px
+    30px
+    rgba(38,29,27,.06);
+
+  scroll-snap-align: start;
+}
+
+
+/* =========================================
+   VIDEO
+========================================= */
+
+.lelas-video-wrap {
+
+  position: relative;
+
+  overflow: hidden;
+
+  aspect-ratio: 9 / 16;
+
+  background:
+    var(--lelas-cream);
+}
+
+
+.lelas-video-wrap video {
+
+  display: block;
+
+  width: 100%;
+
+  height: 100%;
+
+  object-fit: cover;
+
+  background:
+    var(--lelas-cream);
+}
+
+
+/* =========================================
+   PROMO BADGE
+========================================= */
+
+.lelas-promo-badge {
+
+  position: absolute;
+
+  top: 12px;
+
+  left: 12px;
+
+  z-index: 3;
+
+  padding:
+    8px
+    11px;
+
+  color: #fff;
+
+  background:
+    var(--lelas-dark);
+
+  border-radius: 999px;
+
+  font-size: 9px;
+
+  font-weight: 800;
+
+  letter-spacing: .07em;
+
+  line-height: 1;
+
+  box-shadow:
+    0
+    4px
+    15px
+    rgba(0,0,0,.16);
+
+  backdrop-filter:
+    blur(8px);
+}
+
+
+.lelas-promo-badge--pink {
+
+  color: var(--lelas-dark);
+
+  background:
+    rgba(215,166,160,.96);
+}
+
+
+/* =========================================
+   SOUND
+========================================= */
+
+.lelas-sound-button {
+
+  position: absolute;
+
+  right: 12px;
+
+  bottom: 12px;
+
+  z-index: 3;
+
+  display: grid;
+
+  width: 38px;
+
+  height: 38px;
+
+  padding: 0;
+
+  place-items: center;
+
+  color: #fff;
+
+  background:
+    rgba(25,19,18,.58);
+
+  border:
+    1px
+    solid
+    rgba(255,255,255,.3);
+
+  border-radius: 50%;
+
+  backdrop-filter:
+    blur(8px);
+
+  cursor: pointer;
+}
+
+
+.lelas-sound-button svg {
+
+  width: 19px;
+
+  fill: none;
+
+  stroke: currentColor;
+
+  stroke-width: 1.7;
+}
+
+
+/* =========================================
+   PRODUCT INFO
+========================================= */
+
+.lelas-product-info {
+
+  display: grid;
+
+  grid-template-columns:
+    58px
+    minmax(0,1fr)
+    30px;
+
+  align-items: center;
+
+  gap: 12px;
+
+  min-height: 92px;
+
+  padding:
+    11px
+    12px;
+
+  color:
+    var(--lelas-dark) !important;
+
+  text-decoration: none !important;
+
+  background: #fff;
+
+  transition:
+    background .2s ease;
+}
+
+
+.lelas-product-info:hover {
+
+  background:
+    var(--lelas-cream);
+}
+
+
+.lelas-product-info img {
+
+  width: 58px;
+
+  height: 58px;
+
+  object-fit: cover;
+
+  border-radius: 12px;
+
+  background:
+    var(--lelas-cream);
+}
+
+
+/* =========================================
+   PRODUCT TEXT
+========================================= */
+
+.lelas-product-data {
+
+  min-width: 0;
+}
+
+
+.lelas-product-data strong {
+
+  display: block;
+
+  overflow: hidden;
+
+  font-size: 13px;
+
+  font-weight: 700;
+
+  line-height: 1.2;
+
+  text-overflow: ellipsis;
+
+  white-space: nowrap;
+}
+
+
+.lelas-price-row {
+
+  display: flex;
+
+  align-items: baseline;
+
+  gap: 7px;
+
+  margin-top: 5px;
+
+  flex-wrap: wrap;
+}
+
+
+.lelas-price {
+
+  font-size: 15px;
+
+  font-weight: 800;
+
+  line-height: 1;
+}
+
+
+.lelas-old-price {
+
+  font-size: 11px;
+
+  color: rgba(38,29,27,.42);
+
+  text-decoration: line-through;
+
+  line-height: 1;
+}
+
+
+.lelas-product-data small {
+
+  display: block;
+
+  margin-top: 6px;
+
+  font-size: 8px;
+
+  font-weight: 800;
+
+  letter-spacing: .08em;
+
+  color:
+    var(--lelas-pink-dark);
+}
+
+
+/* =========================================
+   ARROW
+========================================= */
+
+.lelas-product-arrow {
+
+  display: grid;
+
+  width: 30px;
+
+  height: 30px;
+
+  place-items: center;
+
+  border:
+    1px
+    solid
+    var(--lelas-border);
+
+  border-radius: 50%;
+
+  font-size: 17px;
+
+  transition:
+    transform .2s ease,
+    background .2s ease;
+}
+
+
+.lelas-product-info:hover
+.lelas-product-arrow {
+
+  transform:
+    translateX(2px);
+
+  background:
+    var(--lelas-cream);
+}
+
+
+/* =========================================
+   MOBILE
+========================================= */
+
+@media (max-width: 767px) {
+
+  .lelas-home-carousel {
+
+    padding:
+      36px
+      0
+      40px;
   }
 
-  .lelas-video-shop__header {
-    display: flex;
-    align-items: flex-end;
-    justify-content: space-between;
-    gap: 24px;
-    margin-bottom: 24px;
+
+  .lelas-carousel-header {
+
+    padding:
+      0
+      20px;
+
+    margin-bottom:
+      18px;
   }
 
-  .lelas-video-shop__eyebrow {
-    margin: 0 0 8px;
-    font-size: 11px;
-    font-weight: 700;
-    letter-spacing: .2em;
+
+  .lelas-carousel-title-wrap h2 {
+
+    font-size: 30px;
   }
 
-  .lelas-video-shop h2 {
-    margin: 0;
-    font: inherit;
-    font-size: clamp(30px, 4vw, 48px);
-    font-weight: 500;
-    line-height: 1.02;
-    letter-spacing: -.035em;
+
+  .lelas-carousel-subtitle {
+
+    max-width: 340px;
+
+    font-size: 13px;
   }
 
-  .lelas-video-shop__intro {
-    margin: 10px 0 0;
-    max-width: 520px;
-    color: rgba(38, 29, 27, .68);
-    font-size: 14px;
-    line-height: 1.45;
+
+  .lelas-carousel-arrows {
+
+    display: none;
   }
 
-  .lelas-video-shop__arrows { display: flex; gap: 9px; }
 
-  .lelas-video-shop__arrow {
-    display: grid;
-    width: 44px;
-    height: 44px;
-    padding: 0;
-    place-items: center;
-    color: var(--lelas-ink);
-    background: #fff;
-    border: 1px solid var(--lelas-line);
-    border-radius: 50%;
-    cursor: pointer;
-    transition: background .2s ease, transform .2s ease;
-  }
+  .lelas-carousel-track {
 
-  .lelas-video-shop__arrow:hover { background: var(--lelas-soft); transform: translateY(-1px); }
-  .lelas-video-shop__arrow svg { width: 20px; fill: none; stroke: currentColor; stroke-width: 1.7; }
+    grid-auto-columns:
+      min(
+        76vw,
+        300px
+      );
 
-  .lelas-video-shop__track {
-    display: grid;
-    grid-auto-flow: column;
-    grid-auto-columns: minmax(245px, calc((100% - 54px) / 4));
-    gap: 18px;
-    overflow-x: auto;
-    padding: 2px 2px 15px;
-    scroll-behavior: smooth;
-    scroll-snap-type: x mandatory;
-    scrollbar-width: thin;
-    scrollbar-color: var(--lelas-accent) transparent;
-    overscroll-behavior-inline: contain;
-  }
-
-  .lelas-video-shop__track::-webkit-scrollbar { height: 4px; }
-  .lelas-video-shop__track::-webkit-scrollbar-track { background: transparent; }
-  .lelas-video-shop__track::-webkit-scrollbar-thumb { background: var(--lelas-accent); border-radius: 20px; }
-
-  .lelas-video-card {
-    min-width: 0;
-    overflow: hidden;
-    background: #fff;
-    border: 1px solid var(--lelas-line);
-    border-radius: 20px;
-    box-shadow: 0 8px 30px rgba(38, 29, 27, .06);
-    scroll-snap-align: start;
-  }
-
-  .lelas-video-card[data-lelas-order="1"] { order: 1; }
-  .lelas-video-card[data-lelas-order="2"] { order: 2; }
-  .lelas-video-card[data-lelas-order="3"] { order: 3; }
-  .lelas-video-card[data-lelas-order="4"] { order: 4; }
-  .lelas-video-card[data-lelas-order="5"] { order: 5; }
-  .lelas-video-card[data-lelas-order="6"] { order: 6; }
-
-  .lelas-video-card__media {
-    position: relative;
-    overflow: hidden;
-    aspect-ratio: 9 / 16;
-    background: var(--lelas-soft);
-  }
-
-  .lelas-video-card video {
-    display: block;
-    width: 100%;
-    height: 100%;
-    object-fit: cover;
-    background: var(--lelas-soft);
-  }
-
-  .lelas-video-card__sound {
-    position: absolute;
-    right: 12px;
-    bottom: 12px;
-    display: grid;
-    width: 38px;
-    height: 38px;
-    padding: 0;
-    place-items: center;
-    color: #fff;
-    background: rgba(25, 19, 18, .58);
-    border: 1px solid rgba(255,255,255,.3);
-    border-radius: 50%;
-    backdrop-filter: blur(8px);
-    cursor: pointer;
-  }
-
-  .lelas-video-card__sound svg { width: 19px; fill: none; stroke: currentColor; stroke-width: 1.7; }
-  .lelas-icon--muted { position: absolute; top: 7px; right: 6px; font-size: 16px; font-weight: 400; line-height: 1; }
-  .lelas-video-card__sound[aria-pressed="true"] .lelas-icon--muted { display: none; }
-
-  .lelas-video-card__new {
-    position: absolute;
-    top: 12px;
-    left: 12px;
-    padding: 7px 10px;
-    color: var(--lelas-ink);
-    background: rgba(255,255,255,.9);
-    border-radius: 999px;
-    font-size: 9px;
-    font-weight: 700;
-    letter-spacing: .14em;
-    backdrop-filter: blur(8px);
-  }
-
-  .lelas-product {
-    display: grid;
-    grid-template-columns: 54px minmax(0, 1fr) 30px;
-    align-items: center;
     gap: 12px;
-    min-height: 78px;
-    padding: 11px 12px;
-    color: var(--lelas-ink) !important;
-    text-decoration: none !important;
-    background: #fff;
-    transition: background .2s ease;
+
+    padding:
+      2px
+      20px
+      14px;
+
+    scroll-padding-inline:
+      20px;
   }
 
-  .lelas-product:hover { background: var(--lelas-soft); }
-  .lelas-product img { width: 54px; height: 54px; object-fit: cover; border-radius: 11px; background: var(--lelas-soft); }
-  .lelas-product__copy { min-width: 0; }
-  .lelas-product__copy strong { display: block; overflow: hidden; font-size: 13px; font-weight: 600; line-height: 1.25; text-overflow: ellipsis; white-space: nowrap; }
-  .lelas-product__copy small { display: block; margin-top: 6px; font-size: 9px; font-weight: 700; letter-spacing: .12em; }
-  .lelas-product__go { display: grid; width: 29px; height: 29px; place-items: center; border: 1px solid var(--lelas-line); border-radius: 50%; font-size: 17px; transition: transform .2s ease; }
-  .lelas-product:hover .lelas-product__go { transform: translateX(2px); }
 
-  @media (max-width: 767px) {
-    .lelas-video-shop { padding: 38px 0 40px; }
-    .lelas-video-shop__header { padding: 0 20px; margin-bottom: 18px; }
-    .lelas-video-shop__intro { max-width: 330px; font-size: 13px; }
-    .lelas-video-shop__arrows { display: none; }
-    .lelas-video-shop__track { grid-auto-columns: min(76vw, 290px); gap: 12px; padding: 2px 20px 14px; scroll-padding-inline: 20px; }
-    .lelas-video-card { border-radius: 18px; }
+  .lelas-product-card {
+
+    border-radius: 18px;
   }
 
-  @media (prefers-reduced-motion: reduce) {
-    .lelas-video-shop__track { scroll-behavior: auto; }
-    .lelas-video-shop__arrow,
-    .lelas-product,
-    .lelas-product__go { transition: none; }
+}
+
+
+/* =========================================
+   REDUCED MOTION
+========================================= */
+
+@media (prefers-reduced-motion: reduce) {
+
+  .lelas-carousel-track {
+
+    scroll-behavior: auto;
   }
+
+}
+
 </style>
 
+
 <script>
-  (() => {
-    const section = document.querySelector('.lelas-video-shop');
-    if (!section || section.dataset.ready === 'true') return;
-    section.dataset.ready = 'true';
 
-    const track = section.querySelector('.lelas-video-shop__track');
-    [...track.children]
-      .sort((firstCard, secondCard) => Number(firstCard.dataset.lelasOrder) - Number(secondCard.dataset.lelasOrder))
-      .forEach((card) => track.appendChild(card));
+(() => {
 
-    const videos = [...section.querySelectorAll('video')];
+  const section =
+    document.querySelector(
+      '.lelas-home-carousel'
+    );
 
-    section.querySelectorAll('[data-lelas-direction]').forEach((button) => {
-      button.addEventListener('click', () => {
-        const card = track.querySelector('.lelas-video-card');
-        const distance = card ? card.getBoundingClientRect().width + 18 : 300;
-        track.scrollBy({ left: button.dataset.lelasDirection === 'next' ? distance : -distance, behavior: 'smooth' });
-      });
+  if (!section) return;
+
+
+  const track =
+    section.querySelector(
+      '.lelas-carousel-track'
+    );
+
+
+  const videos =
+    [
+      ...section.querySelectorAll('video')
+    ];
+
+
+  /* =====================================
+     FLECHAS
+  ====================================== */
+
+  section
+    .querySelectorAll(
+      '.lelas-carousel-arrow'
+    )
+    .forEach((button) => {
+
+      button.addEventListener(
+        'click',
+        () => {
+
+          const card =
+            track.querySelector(
+              '.lelas-product-card'
+            );
+
+          const gap = 18;
+
+          const distance =
+            card
+              ? card.getBoundingClientRect().width + gap
+              : 300;
+
+          const direction =
+            button.dataset.direction === 'next'
+              ? 1
+              : -1;
+
+          track.scrollBy({
+
+            left:
+              distance * direction,
+
+            behavior:
+              'smooth'
+
+          });
+
+        }
+      );
+
     });
 
-    section.querySelectorAll('.lelas-video-card__sound').forEach((button) => {
-      button.addEventListener('click', () => {
-        const video = button.closest('.lelas-video-card').querySelector('video');
-        const turnSoundOn = video.muted;
 
-        videos.forEach((otherVideo) => {
-          if (otherVideo !== video) otherVideo.muted = true;
-        });
-        section.querySelectorAll('.lelas-video-card__sound').forEach((otherButton) => {
-          if (otherButton !== button) {
-            otherButton.setAttribute('aria-pressed', 'false');
-            otherButton.setAttribute('aria-label', 'Activar sonido');
-          }
-        });
+  /* =====================================
+     SONIDO
+  ====================================== */
 
-        video.muted = !turnSoundOn;
-        button.setAttribute('aria-pressed', String(turnSoundOn));
-        button.setAttribute('aria-label', turnSoundOn ? 'Silenciar video' : 'Activar sonido');
-        video.play().catch(() => {});
-      });
+  section
+    .querySelectorAll(
+      '.lelas-sound-button'
+    )
+    .forEach((button) => {
+
+      button.addEventListener(
+        'click',
+        (event) => {
+
+          event.preventDefault();
+
+          event.stopPropagation();
+
+
+          const card =
+            button.closest(
+              '.lelas-product-card'
+            );
+
+
+          const video =
+            card.querySelector(
+              'video'
+            );
+
+
+          const turnSoundOn =
+            video.muted;
+
+
+          videos.forEach(
+            (otherVideo) => {
+
+              if (
+                otherVideo !== video
+              ) {
+
+                otherVideo.muted =
+                  true;
+
+              }
+
+            }
+          );
+
+
+          section
+            .querySelectorAll(
+              '.lelas-sound-button'
+            )
+            .forEach(
+              (otherButton) => {
+
+                if (
+                  otherButton !== button
+                ) {
+
+                  otherButton
+                    .setAttribute(
+                      'aria-pressed',
+                      'false'
+                    );
+
+                  otherButton
+                    .setAttribute(
+                      'aria-label',
+                      'Activar sonido'
+                    );
+
+                }
+
+              }
+            );
+
+
+          video.muted =
+            !turnSoundOn;
+
+
+          button.setAttribute(
+            'aria-pressed',
+            String(turnSoundOn)
+          );
+
+
+          button.setAttribute(
+            'aria-label',
+            turnSoundOn
+              ? 'Silenciar video'
+              : 'Activar sonido'
+          );
+
+
+          video
+            .play()
+            .catch(() => {});
+
+        }
+      );
+
     });
 
-    if ('IntersectionObserver' in window) {
-      const observer = new IntersectionObserver((entries) => {
-        entries.forEach((entry) => {
-          const video = entry.target;
-          if (entry.isIntersecting) video.play().catch(() => {});
-          else video.pause();
-        });
-      }, { threshold: 0.45 });
-      videos.forEach((video) => observer.observe(video));
-    }
-  })();
+
+  /* =====================================
+     AUTOPLAY SEGÚN VISIBILIDAD
+  ====================================== */
+
+  if (
+    'IntersectionObserver'
+    in window
+  ) {
+
+    const observer =
+      new IntersectionObserver(
+        (entries) => {
+
+          entries.forEach(
+            (entry) => {
+
+              const video =
+                entry.target;
+
+
+              if (
+                entry.isIntersecting
+              ) {
+
+                video
+                  .play()
+                  .catch(() => {});
+
+              } else {
+
+                video.pause();
+
+              }
+
+            }
+          );
+
+        },
+        {
+          threshold: 0.45
+        }
+      );
+
+
+    videos.forEach(
+      (video) => {
+
+        observer.observe(video);
+
+      }
+    );
+
+  }
+
+})();
+
 </script>
+
