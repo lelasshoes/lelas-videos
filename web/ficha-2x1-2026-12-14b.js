@@ -257,15 +257,17 @@ if (document.readyState === 'loading') document.addEventListener('DOMContentLoad
   function checkout() {
     if (!/\/checkout\/v3\/start\//.test(location.pathname)) { limpiarCheckout(); return; }
     var tot = document.querySelector('span[test-id=cart-total-price]'); if (!tot) { limpiarCheckout(); return; }
-    var tabla = tot.closest('table'); if (!tabla) return;
-    var sub = 0, desc = 0;
+    var tabla = tot.closest('.summary-details') || tot.closest('.summary') || tot.closest('table'); if (!tabla) return;
+    var sub = 0, desc = 0, pago = 0;
     [].forEach.call(tabla.querySelectorAll('tr'), function (r) {
       if (r.classList.contains('lx-ck-total') || r.classList.contains('lx-ck-card')) return;
       var t = r.textContent.replace(/\s+/g, ' ');
+      if (/transferencia|medio de pago|descuento por pago/i.test(t)) { pago = 1; return; }
       if (/^\s*Subtotal/i.test(t)) sub = num(t.replace(/^[^$]*/, ''));
       else if (/-\s*\$/.test(t) && !/Total/.test(t)) desc += num(t.replace(/^[^$]*/, ''));
     });
     var v = num(tot.textContent), prod = sub - desc;
+    if (pago) { limpiarCheckout(); return; }
     if (!(v > 0 && prod > 0 && prod <= v + 1)) { limpiarCheckout(); return; }
     var tv = fmt(Math.round((v - prod * 0.1) * 100) / 100), cv = fmt(v);
     document.documentElement.classList.add('lx-ck-on');
