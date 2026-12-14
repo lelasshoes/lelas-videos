@@ -82,7 +82,7 @@
     '.lxb.lxs{padding-top:20px}.lxs-ui .rb{right:auto!important;left:50%;transform:translateX(-50%);white-space:nowrap;z-index:2}.lxs-ui .st{top:-24px}' +
     '.lxs-ui .bg{position:absolute;left:64px;top:20px;width:32px;height:auto;transform:rotate(10deg);filter:drop-shadow(0 3px 5px rgba(0,0,0,.28));pointer-events:none}.lxs-ui .bg[hidden]{display:none}.lxs-ui .tt{color:#b4121b;font-size:16px}.lxs-ui .ah{display:inline-block;margin-top:4px;background:#e6f4ea;color:#1e6b3a;font:700 12px \"Golos Text\",sans-serif;padding:3px 8px;border-radius:6px}' +
     '.lxs-ui .bt{height:42px;font-size:15px;margin-top:10px;box-shadow:0 4px 12px rgba(180,18,27,.28)}' +
-    '.lxs-ui .bg{display:none!important}.lxs-ui .ah{white-space:nowrap;position:relative;line-height:18px!important;padding:3px 28px 3px 8px!important}.lxs-ui .bi{position:absolute!important;right:5px;top:50%;display:block!important;height:26px!important;width:auto!important;max-width:none!important;margin:0!important;transform:translateY(-50%) rotate(8deg);filter:drop-shadow(0 1px 2px rgba(0,0,0,.2))}' +
+    '.lxs-ui .bg{display:none!important}.lxs-ui .ah{white-space:nowrap;position:relative;line-height:18px!important;padding:3px 25px 3px 8px!important}.lxs-ui .bi{position:absolute!important;right:4px;top:50%;display:block!important;height:26px!important;width:auto!important;max-width:none!important;margin:0!important;transform:translateY(-50%) rotate(8deg);filter:drop-shadow(0 1px 2px rgba(0,0,0,.2))}' +
     /* v22: botones más simples */
     '.lxs-ui .md{display:flex!important;gap:0!important;background:#f4efe6!important;border-radius:999px!important;padding:3px!important}' +
     '.lxs-ui .md button{height:32px!important;border:0!important;border-radius:999px!important;background:transparent!important;font-size:13px!important;color:#7a6a5c!important}.lxs-ui .md button img{display:none!important}' +
@@ -390,7 +390,7 @@
     var ahh = '', modo = p ? 'extra' : (/^Te sale/.test(sbh) ? 'gratis' : 'por');
     if (modo === 'extra' && pr.length > 1) {
       var a1 = num(pr[0]), a0 = num(pr[1]);
-      if (a0 > a1) { tth = '¡Tu 3.º par con ' + Math.round((a0 - a1) / a0 * 100) + '% OFF!'; ahh = 'Ahorrás ' + plata(a0 - a1) + (g ? ' + bolsa gratis' : ''); }
+      if (a0 > a1) { tth = '¡Tu 3.º par con ' + Math.round((a0 - a1) / a0 * 100) + '% OFF!'; ahh = 'Ahorrás ' + plata(a0 - a1) + (g ? ' + bolsa GRATIS' : ''); }
     var bolsa = modo === 'extra' && g;
     } else if (modo === 'gratis') {
       var g0 = (sbh.replace(/<[^>]+>/g, ' ').match(/\$\s?[\d.]+/) || [])[0];
