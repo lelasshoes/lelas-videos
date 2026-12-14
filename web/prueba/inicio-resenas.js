@@ -6,10 +6,10 @@
   window.__lelasResenas = 1;
   var M = 'https://media.revie.lat/tn-5617986/ME';
   var R = [
-    ['39b29064bcfc0316e41ece5ac98e3cbb', 'Excelente producto, compré el dos por uno de las sandalias tipo franciscanas, son súper cómodas y la calidad hermosa. El envío impecable!! Sin dudas, voy a volver a comprar.', 'Gabriela T.', 'Birken Meli'],
-    ['f3971b290e3cfaf74c50de0fb5860072', 'Me llegaron mis birken Meli, las compré en el 2x1. El envío fue rapidísimo y las amooo! […] Yo soy talle 38, me compré 37/38 y me quedaron justitas justitas.', 'Manuela P.', 'Birken Meli'],
     ['69c5c9b3b5bc779c6f9cf4b884c6af5a', 'Es la primera vez que compro y la verdad me encantaron! me compre en el 2x1, las mismas sandalias en distinto color, super cómodas y con muy buena terminación.', 'Celeste R.', 'Ceci'],
     ['b1bfa831e7ed9f2acf785da30a9e1606', 'La verdad super satisfecha con las sandalias. Me encantaron!!!', 'Itati O.', 'Ceci'],
+    ['f3971b290e3cfaf74c50de0fb5860072', 'Me llegaron mis birken Meli, las compré en el 2x1. El envío fue rapidísimo y las amooo! […] Yo soy talle 38, me compré 37/38 y me quedaron justitas justitas.', 'Manuela P.', 'Birken Meli'],
+    ['39b29064bcfc0316e41ece5ac98e3cbb', 'Excelente producto, compré el dos por uno de las sandalias tipo franciscanas, son súper cómodas y la calidad hermosa. El envío impecable!! Sin dudas, voy a volver a comprar.', 'Gabriela T.', 'Birken Meli'],
     ['d5d2e16f05a5ae715e1c96a1ce447551', 'Muy cómodas y lindas', 'Noelia M.', 'Ceci'],
     ['5752b8a93aed82aace0b867d6ccf73a2', 'Muy buen producto, excelente relación precio calidad. Muy recomendable💪🏻', 'Fernanda B.', 'Ceci']
   ];
