@@ -209,9 +209,29 @@
       cambiar(d.selTalle, talleAct);
       btn.disabled = true; btn.textContent = 'Agregando…';
       ga('lelas_cartel_agregar', { producto: d.prod, color: colorAct.valor, talle: talleAct });
+      var cuenta = function () {
+        var w = document.querySelector('.js-cart-widget-amount');
+        return w ? parseInt(w.textContent, 10) || 0 : -1;
+      };
+      var antes = cuenta();
       setTimeout(function () {
         real.click();
-        setTimeout(function () { cerrar(); }, 350);
+        // Apenas entra al carrito: cierra el cartel y abre el carrito (ahí se ve el 2x1 ya descontado),
+        // en vez del aviso de la tienda que muestra el precio de lista de 1 par.
+        var vueltas = 0;
+        var mirar = setInterval(function () {
+          vueltas++;
+          var ya = antes >= 0 && cuenta() > antes;
+          if (!ya && vueltas < 40) return;
+          clearInterval(mirar);
+          cerrar();
+          if (!ya) return;
+          var avisos = document.querySelectorAll('.js-notification-cart');
+          for (var q = 0; q < avisos.length; q++) avisos[q].style.visibility = 'hidden';
+          setTimeout(function () { for (var q = 0; q < avisos.length; q++) avisos[q].style.visibility = ''; }, 8000);
+          var bc = document.querySelector('.js-modal-open-private[data-target="#modal-cart"], [data-target="#modal-cart"]');
+          if (bc) setTimeout(function () { bc.click(); }, 250);
+        }, 150);
       }, 150);
     };
 
