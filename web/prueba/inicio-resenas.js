@@ -88,5 +88,5 @@
     slot.style.display = 'none';
     return true;
   }
-  var n = 0, t = setInterval(function () { if (go() || ++n > 60) clearInterval(t); }, 250);
+  var n = 0, t = setInterval(function () { if (go() || ++n > 160) clearInterval(t); }, 250);
 })();
