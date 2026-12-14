@@ -85,7 +85,10 @@
           '<div class="vf">✓ ' + r[3].toUpperCase() + '</div><p>' + r[1] + '</p></div></div>'; }).join('') + '</div>';
     }
     w.innerHTML = cab + cuerpo;
-    prod.parentNode.insertBefore(w, prod.nextSibling);
+    /* orden del dueño: productos → famosos → reseñas */
+    var fam = document.querySelector('.lf');
+    var ancla = (fam && (prod.compareDocumentPosition(fam) & 4)) ? fam : prod;
+    ancla.parentNode.insertBefore(w, ancla.nextSibling);
     /* el widget de Revie del pie se esconde cuando aparece (tarda en cargar) */
     var k = 0, h = setInterval(function () {
       var slot = [...document.querySelectorAll('.js-nubesdk-slot')].find(function (e) { return /reseñas/.test((e.innerText || '').slice(0, 80)); });
