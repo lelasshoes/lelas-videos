@@ -30,8 +30,8 @@
       '#lx-res .cd img{width:100%!important;height:200px!important;object-fit:cover}' +
       '#lx-res .tx{padding:18px 20px 22px}#lx-res .nm{display:flex;justify-content:space-between;align-items:center;font-weight:600;font-size:15px;color:#1a1a1a}' +
       '#lx-res .nm .es{color:#F4C64E;font-size:13px;letter-spacing:0}' +
-      '#lx-res .vf{display:flex;align-items:center;gap:7px;font-size:12px;font-weight:600;letter-spacing:.04em;color:#A40A0C;margin:10px 0 12px}' +
-      '#lx-res .vf:before{content:"✓";display:inline-flex;align-items:center;justify-content:center;width:14px;height:14px;border-radius:50%;background:#A40A0C;color:#fff;font-size:9px}' +
+      '#lx-res .vf{display:flex;align-items:center;gap:8px;font-size:12px;font-weight:500;letter-spacing:.03em;color:#A40A0C;margin:12px 0 12px}' +
+      '#lx-res .vf:before{content:"";width:15px;height:15px;flex:0 0 15px;background:url("data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 24 24%22%3E%3Cpath fill=%22%23A40A0C%22 d=%22M12 1l2.6 2.1 3.3-.4.9 3.2 3 1.5-1 3.2 1 3.2-3 1.5-.9 3.2-3.3-.4L12 23l-2.6-2.1-3.3.4-.9-3.2-3-1.5 1-3.2-1-3.2 3-1.5.9-3.2 3.3.4z%22/%3E%3Cpath fill=%22none%22 stroke=%22%23fff%22 stroke-width=%222.4%22 stroke-linecap=%22round%22 stroke-linejoin=%22round%22 d=%22M7.8 12.2l2.9 2.9 5.5-5.6%22/%3E%3C/svg%3E") center/contain no-repeat}' +
       '#lx-res .tx p{margin:0;font-size:13.5px;line-height:1.65;color:#5a5a5a}',
     foto: '#lx-res{background:#F9F8F1}#lx-res .cd{flex:0 0 76%;scroll-snap-align:center;background:#fff;border-radius:18px;overflow:hidden;text-align:left;box-shadow:0 4px 14px rgba(0,0,0,.06)}' +
       '#lx-res .cd img{width:100%!important;aspect-ratio:1/1;object-fit:cover}#lx-res .tx{padding:12px 14px 16px}' +
