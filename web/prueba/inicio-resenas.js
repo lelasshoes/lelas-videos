@@ -13,7 +13,7 @@
     ['d5d2e16f05a5ae715e1c96a1ce447551', 'Muy cómodas y lindas', 'Noelia M.', 'Ceci'],
     ['5752b8a93aed82aace0b867d6ccf73a2', 'Muy buen producto, excelente relación precio calidad. Muy recomendable💪🏻', 'Fernanda B.', 'Ceci']
   ];
-  var EST = window.__lxEstRes || 'foto';
+  var EST = window.__lxEstRes || 'smud';
   var st5 = '<i class="es">★★★★★</i>';
   var base = '#lx-res{padding:34px 0 24px;text-align:center;font-family:Poppins,system-ui,sans-serif;background:#fff}' +
     '#lx-res .ki{display:inline-block;font-size:11.5px;font-weight:600;color:#fff;background:#1a1a1a;padding:5px 12px;border-radius:99px}#lx-res .ki .es{color:#F5B301}' +
@@ -22,6 +22,17 @@
     '#lx-res .tr{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;padding:4px 18px 12px;scrollbar-width:none}#lx-res .tr::-webkit-scrollbar{display:none}' +
     '#lx-res img{display:block!important;max-width:none!important}';
   var CSS = {
+    smud: '#lx-res{background:#F9F8F1;padding:40px 0 30px;font-family:Poppins,sans-serif}' +
+      '#lx-res .ki{background:#A40A0C;color:#fff;font-size:12.5px;font-weight:500;padding:6px 14px;border-radius:99px}#lx-res .ki .es{color:#fff;letter-spacing:0}' +
+      '#lx-res h3{margin:12px 0 22px!important;font-size:29px!important;line-height:1.15!important;font-weight:700!important;letter-spacing:-.02em;color:#1a1a1a!important}#lx-res h3 b{display:block;color:#A40A0C;font-weight:700}' +
+      '#lx-res .tr{gap:15px;padding:0 17px 6px}' +
+      '#lx-res .cd{flex:0 0 69%;scroll-snap-align:start;scroll-margin-left:17px;background:#F1ECE3;border-radius:16px;overflow:hidden;text-align:left}' +
+      '#lx-res .cd img{width:100%!important;height:200px!important;object-fit:cover}' +
+      '#lx-res .tx{padding:18px 20px 22px}#lx-res .nm{display:flex;justify-content:space-between;align-items:center;font-weight:600;font-size:15px;color:#1a1a1a}' +
+      '#lx-res .nm .es{color:#1a1a1a;font-size:11px;letter-spacing:0}' +
+      '#lx-res .vf{display:flex;align-items:center;gap:7px;font-size:12px;font-weight:600;letter-spacing:.04em;color:#A40A0C;margin:10px 0 12px}' +
+      '#lx-res .vf:before{content:"✓";display:inline-flex;align-items:center;justify-content:center;width:14px;height:14px;border-radius:50%;background:#A40A0C;color:#fff;font-size:9px}' +
+      '#lx-res .tx p{margin:0;font-size:13.5px;line-height:1.65;color:#5a5a5a}',
     foto: '#lx-res{background:#F9F8F1}#lx-res .cd{flex:0 0 76%;scroll-snap-align:center;background:#fff;border-radius:18px;overflow:hidden;text-align:left;box-shadow:0 4px 14px rgba(0,0,0,.06)}' +
       '#lx-res .cd img{width:100%!important;aspect-ratio:1/1;object-fit:cover}#lx-res .tx{padding:12px 14px 16px}' +
       '#lx-res .nm{display:flex;justify-content:space-between;font-weight:700;font-size:14px;color:#1a1a1a}#lx-res .vf{font-size:11px;font-weight:600;color:#2e7d32;margin:4px 0 6px;letter-spacing:.03em}' +
@@ -62,6 +73,11 @@
     } else if (EST === 'tira') {
       cuerpo = '<h3>Ellas ya las <b>tienen</b></h3><div class="tr">' + R.map(function (r) {
         return '<div class="cd"><img src="' + M + r[0] + '.jpg" alt=""><p>' + st5 + ' “' + corto(r[1], 46) + '”<b>' + r[2] + '</b></p></div>'; }).join('') + '</div>';
+    } else if (EST === 'smud') {
+      cab = '<span class="ki">' + st5 + ' 4,9/5 basado en +5.699 reseñas</span>';
+      cuerpo = '<h3>Ustedes son <b>nuestro marketing</b></h3><div class="tr">' + R.map(function (r) {
+        return '<div class="cd"><img src="' + M + r[0] + '.jpg" alt="Reseña de ' + r[2] + '"><div class="tx"><div class="nm"><span>' + r[2] + '</span>' + st5 + '</div>' +
+          '<div class="vf">COMPRÓ ' + r[3].toUpperCase() + '</div><p>' + r[1] + '</p></div></div>'; }).join('') + '</div>';
     } else {
       cuerpo = '<h3>Ellas ya las <b>tienen</b></h3><div class="tr">' + R.map(function (r) {
         return '<div class="cd"><img src="' + M + r[0] + '.jpg" alt="Reseña de ' + r[2] + '"><div class="tx"><div class="nm"><span>' + r[2] + '</span>' + st5 + '</div>' +
