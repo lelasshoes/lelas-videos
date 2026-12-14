@@ -82,7 +82,7 @@
     '.lxb.lxs{padding-top:20px}.lxs-ui .rb{right:auto!important;left:50%;transform:translateX(-50%);white-space:nowrap;z-index:2}.lxs-ui .st{top:-24px}' +
     '.lxs-ui .bg{position:absolute;left:64px;top:20px;width:32px;height:auto;transform:rotate(10deg);filter:drop-shadow(0 3px 5px rgba(0,0,0,.28));pointer-events:none}.lxs-ui .bg[hidden]{display:none}.lxs-ui .tt{color:#b4121b;font-size:16px}.lxs-ui .ah{display:inline-block;margin-top:4px;background:#e6f4ea;color:#1e6b3a;font:700 12px \"Golos Text\",sans-serif;padding:3px 8px;border-radius:6px}' +
     '.lxs-ui .bt{height:42px;font-size:15px;margin-top:10px;box-shadow:0 4px 12px rgba(180,18,27,.28)}' +
-    '.lxs-ui .bg{display:none!important}.lxs-ui .ah{white-space:nowrap}.lxs-ui .bi{display:inline-block!important;width:18px!important;max-width:none!important;height:auto!important;vertical-align:-5px!important;margin:0 0 0 4px!important;transform:rotate(8deg)}' +
+    '.lxs-ui .bg{display:none!important}.lxs-ui .ah{white-space:nowrap;font-size:11.5px!important;padding:3px 6px!important;line-height:16px!important}.lxs-ui .bi{display:inline-block!important;height:17px!important;width:auto!important;max-width:none!important;vertical-align:-4px!important;margin:0 0 0 3px!important;transform:rotate(8deg)}' +
     /* v22: botones más simples */
     '.lxs-ui .md{display:flex!important;gap:0!important;background:#f4efe6!important;border-radius:999px!important;padding:3px!important}' +
     '.lxs-ui .md button{height:32px!important;border:0!important;border-radius:999px!important;background:transparent!important;font-size:13px!important;color:#7a6a5c!important}.lxs-ui .md button img{display:none!important}' +
