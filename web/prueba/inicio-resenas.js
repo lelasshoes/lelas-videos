@@ -77,7 +77,7 @@
       cab = '<span class="ki">' + st5 + ' 4,9/5 basado en +5.699 reseñas</span>';
       cuerpo = '<h3>Ustedes son <b>nuestro marketing</b></h3><div class="tr">' + R.map(function (r) {
         return '<div class="cd"><img src="' + M + r[0] + '.jpg" alt="Reseña de ' + r[2] + '"><div class="tx"><div class="nm"><span>' + r[2] + '</span>' + st5 + '</div>' +
-          '<div class="vf">COMPRÓ ' + r[3].toUpperCase() + '</div><p>' + r[1] + '</p></div></div>'; }).join('') + '</div>';
+          '<div class="vf">COMPRA VERIFICADA</div><p>' + r[1] + '</p></div></div>'; }).join('') + '</div>';
     } else {
       cuerpo = '<h3>Ellas ya las <b>tienen</b></h3><div class="tr">' + R.map(function (r) {
         return '<div class="cd"><img src="' + M + r[0] + '.jpg" alt="Reseña de ' + r[2] + '"><div class="tx"><div class="nm"><span>' + r[2] + '</span>' + st5 + '</div>' +
