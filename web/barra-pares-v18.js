@@ -358,10 +358,14 @@
     var t = card.querySelector('.t'), p = card.querySelector('.p'), s2 = card.querySelector('.s'), g = card.querySelector('.gift');
     /* v18: título corto y el precio abajo («Sumá otro par» / «Te sale GRATIS $66.656») */
     var tth = t ? t.innerHTML : '', sbh = '';
-    if (p) sbh = p.innerHTML + (g ? ' + bolsa <b style="font-size:12.5px">gratis</b>' : '');
+    if (p) sbh = p.innerHTML + (g ? ' <span style="white-space:nowrap">+ bolsa <b style="font-size:12.5px">gratis</b></span>' : '');
     else {
       var mm = tth.match(/^(.*?)\s+(y te sale|por)\s+([\s\S]*)$/);
-      if (mm) { tth = mm[1]; sbh = (mm[2] === 'y te sale' ? 'Te sale ' : '') + mm[3]; } else sbh = s2 ? s2.innerHTML : '';
+      if (mm) {
+        tth = mm[1]; sbh = (mm[2] === 'y te sale' ? 'Te sale ' : '') + mm[3];
+        /* «Sumá otro par por $66.656»: sumar el gancho «y el siguiente te sale GRATIS» */
+        if (mm[2] === 'por' && s2) sbh += ' <span style="white-space:nowrap">' + s2.innerHTML.replace(/\s*\(2x1\)\s*$/, '') + '</span>';
+      } else sbh = s2 ? s2.innerHTML : '';
     }
     ponerH(sk.querySelector('.tt'), tth);
     ponerH(sk.querySelector('.sb'), sbh);
