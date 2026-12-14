@@ -387,7 +387,7 @@
     var num = function (x) { return +String(x).replace(/[^\d]/g, ''); };
     var plata = function (n) { return '$' + String(n).replace(/\B(?=(\d{3})+(?!\d))/g, '.'); };
     var pr = (p ? p.textContent : '').match(/\$\s?[\d.]+/g) || [];
-    var ahh = '', modo = p ? 'extra' : (/te sale/i.test(sbh) ? 'gratis' : 'por');
+    var ahh = '', modo = p ? 'extra' : (/^Te sale/.test(sbh) ? 'gratis' : 'por');
     if (modo === 'extra' && pr.length > 1) {
       var a1 = num(pr[0]), a0 = num(pr[1]);
       if (a0 > a1) { tth = '¡Tu 3.º par con ' + Math.round((a0 - a1) / a0 * 100) + '% OFF!'; ahh = 'Ahorrás ' + plata(a0 - a1) + (g ? ' + bolsa gratis' : ''); }
