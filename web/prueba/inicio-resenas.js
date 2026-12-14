@@ -1,17 +1,17 @@
 /* Lelas - Reseñas elegidas en el inicio (14/12, PRUEBA, sin publicar).
    El carrusel de Revie mostraba primero fotos de pies de cerca. En el inicio se reemplaza por 6 reseñas
-   reales elegidas a mano (fotos y textos de Revie, solo Ceci y Birken Meli). Las fichas no se tocan. */
+   reales elegidas a mano (fotos y textos de Revie, textos tal cual, solo Ceci y Birken Meli). Las fichas no se tocan. */
 (function () {
   if (location.pathname !== '/' || window.__lelasResenas) return;
   window.__lelasResenas = 1;
   var M = 'https://media.revie.lat/tn-5617986/ME';
   var R = [
-    ['39b29064bcfc0316e41ece5ac98e3cbb', 'Compré el 2x1, son súper cómodas y la calidad hermosa. El envío impecable. Sin dudas voy a volver a comprar.', 'Gabriela T.', 'Birken Meli · Beige'],
-    ['f3971b290e3cfaf74c50de0fb5860072', 'Me llegaron mis Birken Meli del 2x1. El envío fue rapidísimo y las amo. Soy talle 38, pedí 37/38 y me quedaron justitas.', 'Manuela P.', 'Birken Meli · Marrón'],
-    ['69c5c9b3b5bc779c6f9cf4b884c6af5a', 'Primera vez que compro y me encantaron. Me compré el 2x1 en dos colores: súper cómodas y muy buena terminación.', 'Celeste R.', 'Ceci · Verde'],
-    ['b1bfa831e7ed9f2acf785da30a9e1606', 'La verdad súper satisfecha con las sandalias. ¡Me encantaron!', 'Itati O.', 'Ceci · Verde'],
-    ['d5d2e16f05a5ae715e1c96a1ce447551', 'Muy cómodas y lindas.', 'Noelia M.', 'Ceci · Marrón'],
-    ['5752b8a93aed82aace0b867d6ccf73a2', 'Muy buen producto, excelente relación precio calidad. Muy recomendable.', 'Fernanda B.', 'Ceci · Negro']
+    ['39b29064bcfc0316e41ece5ac98e3cbb', 'Excelente producto, compré el dos por uno de las sandalias tipo franciscanas, son súper cómodas y la calidad hermosa. El envío impecable!! Sin dudas, voy a volver a comprar.', 'Gabriela T.', 'Birken Meli · Beige'],
+    ['f3971b290e3cfaf74c50de0fb5860072', 'Me llegaron mis birken Meli, las compré en el 2x1. El envío fue rapidísimo y las amooo! […] Yo soy talle 38, me compré 37/38 y me quedaron justitas justitas.', 'Manuela P.', 'Birken Meli · Marrón'],
+    ['69c5c9b3b5bc779c6f9cf4b884c6af5a', 'Es la primera vez que compro y la verdad me encantaron! me compre en el 2x1, las mismas sandalias en distinto color, super cómodas y con muy buena terminación.', 'Celeste R.', 'Ceci · Verde'],
+    ['b1bfa831e7ed9f2acf785da30a9e1606', 'La verdad super satisfecha con las sandalias. Me encantaron!!!', 'Itati O.', 'Ceci · Verde'],
+    ['d5d2e16f05a5ae715e1c96a1ce447551', 'Muy cómodas y lindas', 'Noelia M.', 'Ceci · Marrón'],
+    ['5752b8a93aed82aace0b867d6ccf73a2', 'Muy buen producto, excelente relación precio calidad. Muy recomendable💪🏻', 'Fernanda B.', 'Ceci · Negro']
   ];
   var css = '#lx-res{padding:28px 0 18px;background:#fff;text-align:center}' +
     '#lx-res .hd{display:flex;align-items:center;justify-content:center;gap:10px;margin-bottom:4px}' +
@@ -34,7 +34,7 @@
       '<p class="sb">Lo que dicen las que ya las tienen</p><div class="tr">' +
       R.map(function (r) {
         return '<div class="cd"><img src="' + M + r[0] + '.jpg" alt="Reseña de ' + r[2] + '" loading="lazy"><div class="tx"><div class="s">★★★★★</div>' +
-          '<p>“' + r[1] + '”</p><b>' + r[2] + '</b><span>Compra verificada · ' + r[3] + '</span></div></div>';
+          '<p>“' + r[1] + '”</p><b>' + r[2] + '</b><span>' + r[3] + '</span></div></div>';
       }).join('') + '</div><div class="mas">Deslizá para ver más →</div>';
     slot.parentNode.insertBefore(w, slot);
     slot.style.display = 'none';
