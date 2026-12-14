@@ -13,47 +13,61 @@
     ['d5d2e16f05a5ae715e1c96a1ce447551', 'Muy cómodas y lindas', 'Noelia M.', 'Ceci'],
     ['5752b8a93aed82aace0b867d6ccf73a2', 'Muy buen producto, excelente relación precio calidad. Muy recomendable💪🏻', 'Fernanda B.', 'Ceci']
   ];
-  var EST = window.__lxEstRes || 'A';
-  var base = '#lx-res{padding:34px 0 22px;text-align:center;font-family:Poppins,system-ui,sans-serif}' +
-    '#lx-res .ki{font-size:11px;font-weight:700;letter-spacing:.14em;color:#A40A0C}' +
-    '#lx-res h3{margin:6px 0 4px!important;font-size:24px!important;line-height:1.15!important;font-weight:700!important;color:#1a1a1a!important}' +
-    '#lx-res .rt{font-size:13px;color:#555;margin:0 0 16px}#lx-res .rt i{font-style:normal;color:#F5B301;letter-spacing:1px}' +
-    '#lx-res .tr{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;padding:4px 18px 14px;scrollbar-width:none}#lx-res .tr::-webkit-scrollbar{display:none}' +
-    '#lx-res .cd{flex:0 0 72%;max-width:270px;scroll-snap-align:center;text-align:left;position:relative}' +
-    '#lx-res .cd img{display:block!important;width:100%!important;object-fit:cover}' +
-    '#lx-res .dots{display:flex;justify-content:center;gap:6px;margin-top:2px}#lx-res .dots span{width:6px;height:6px;border-radius:9px;background:#d9d4c7;transition:all .25s}#lx-res .dots span.on{width:18px;background:#A40A0C}';
-  var A = '#lx-res{background:#F9F8F1}' +
-    '#lx-res .cd{background:#fff;border-radius:18px;padding:10px;box-shadow:0 6px 18px rgba(60,40,20,.08)}' +
-    '#lx-res .cd img{aspect-ratio:4/5;border-radius:12px}' +
-    '#lx-res .ch{position:absolute;top:18px;left:18px;background:rgba(255,255,255,.92);color:#1a1a1a;font-size:11px;font-weight:700;padding:4px 9px;border-radius:99px}' +
-    '#lx-res .tx{padding:10px 4px 4px}#lx-res .tx .q{font-family:Georgia,serif;font-size:34px;line-height:.6;color:#A40A0C;height:14px}' +
-    '#lx-res .tx p{margin:4px 0 10px;font-size:13.5px;line-height:1.4;color:#2a2a2a}' +
-    '#lx-res .tx .nm{display:flex;align-items:center;justify-content:space-between;font-size:12.5px;font-weight:700;color:#1a1a1a}#lx-res .tx .nm i{font-style:normal;color:#F5B301;font-weight:400;letter-spacing:1px}';
-  var B = '#lx-res{background:#fff}' +
-    '#lx-res .cd{border-radius:20px;overflow:hidden;aspect-ratio:3/4;box-shadow:0 8px 22px rgba(0,0,0,.16)}' +
-    '#lx-res .cd img{position:absolute;inset:0;height:100%!important}' +
-    '#lx-res .cd:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,0) 38%,rgba(0,0,0,.78) 100%)}' +
-    '#lx-res .ch{position:absolute;z-index:2;top:12px;left:12px;background:#A40A0C;color:#fff;font-size:11px;font-weight:700;padding:4px 10px;border-radius:99px}' +
-    '#lx-res .tx{position:absolute;z-index:2;left:0;right:0;bottom:0;padding:14px 14px 15px;color:#fff}#lx-res .tx .q{display:none}' +
-    '#lx-res .tx p{margin:0 0 8px;font-size:13.5px;line-height:1.35;font-weight:600;color:#fff;display:-webkit-box;-webkit-line-clamp:5;-webkit-box-orient:vertical;overflow:hidden}' +
-    '#lx-res .tx .nm{display:flex;align-items:center;justify-content:space-between;font-size:12.5px;font-weight:700}#lx-res .tx .nm i{font-style:normal;color:#F5B301;letter-spacing:1px}';
-  var css = base + (EST === 'B' ? B : A);
+  var EST = window.__lxEstRes || 'foto';
+  var st5 = '<i class="es">★★★★★</i>';
+  var base = '#lx-res{padding:34px 0 24px;text-align:center;font-family:Poppins,system-ui,sans-serif;background:#fff}' +
+    '#lx-res .ki{display:inline-block;font-size:11.5px;font-weight:600;color:#fff;background:#1a1a1a;padding:5px 12px;border-radius:99px}#lx-res .ki .es{color:#F5B301}' +
+    '#lx-res h3{margin:10px 0 16px!important;font-size:24px!important;line-height:1.15!important;font-weight:700!important;color:#1a1a1a!important}#lx-res h3 b{color:#A40A0C}' +
+    '#lx-res i.es{font-style:normal;color:#F5B301;letter-spacing:1px}' +
+    '#lx-res .tr{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;padding:4px 18px 12px;scrollbar-width:none}#lx-res .tr::-webkit-scrollbar{display:none}' +
+    '#lx-res img{display:block!important;max-width:none!important}';
+  var CSS = {
+    foto: '#lx-res{background:#F9F8F1}#lx-res .cd{flex:0 0 76%;scroll-snap-align:center;background:#fff;border-radius:18px;overflow:hidden;text-align:left;box-shadow:0 4px 14px rgba(0,0,0,.06)}' +
+      '#lx-res .cd img{width:100%!important;aspect-ratio:1/1;object-fit:cover}#lx-res .tx{padding:12px 14px 16px}' +
+      '#lx-res .nm{display:flex;justify-content:space-between;font-weight:700;font-size:14px;color:#1a1a1a}#lx-res .vf{font-size:11px;font-weight:600;color:#2e7d32;margin:4px 0 6px;letter-spacing:.03em}' +
+      '#lx-res .tx p{margin:0;font-size:13px;line-height:1.45;color:#555}',
+    texto: '#lx-res{background:#F9F8F1}#lx-res .cd{flex:0 0 78%;scroll-snap-align:center;background:#fff;border:1px solid #e9e4d8;padding:18px 18px 16px;text-align:left;display:flex;flex-direction:column}' +
+      '#lx-res .cd .t{font-family:Georgia,serif;font-size:19px;font-weight:700;color:#1a1a1a;margin:8px 0 6px}#lx-res .cd p{margin:0 0 14px;font-size:13.5px;line-height:1.5;color:#444;flex:1}' +
+      '#lx-res .cd .nm{border-top:1px solid #eee;padding-top:10px;font-size:12.5px;color:#777}',
+    destacada: '#lx-res .po{position:relative;height:250px;margin:0 18px 18px}#lx-res .po img{position:absolute;width:56%!important;aspect-ratio:4/5;object-fit:cover;border:7px solid #fff;box-shadow:0 6px 18px rgba(0,0,0,.18)}' +
+      '#lx-res .po img:nth-child(1){left:0;top:10px;transform:rotate(-5deg)}#lx-res .po img:nth-child(2){right:0;top:0;transform:rotate(4deg)}' +
+      '#lx-res .po .se{position:absolute;left:50%;top:44%;transform:translate(-50%,-50%) rotate(-8deg);z-index:2;background:#A40A0C;color:#fff;font-weight:800;font-size:11px;line-height:1.1;width:62px;height:62px;border-radius:50%;display:flex;align-items:center;justify-content:center;text-align:center;box-shadow:0 3px 8px rgba(0,0,0,.25)}' +
+      '#lx-res .q{padding:0 22px;text-align:left}#lx-res .q .t{font-size:22px;font-weight:700;color:#1a1a1a;margin:6px 0 8px}#lx-res .q p{margin:0 0 10px;font-size:14px;line-height:1.5;color:#444}#lx-res .q .nm{font-size:12.5px;color:#777}',
+    grilla: '#lx-res .gr{display:grid;grid-template-columns:repeat(3,1fr);gap:4px;margin:0 14px}#lx-res .gr img{width:100%!important;aspect-ratio:1/1;object-fit:cover;border-radius:6px}' +
+      '#lx-res .gq{margin:14px 22px 0;font-size:14px;line-height:1.45;color:#333}#lx-res .gq .nm{display:block;font-size:12px;color:#777;margin-top:4px}',
+    tira: '#lx-res{padding:20px 0 18px;background:#F9F8F1}#lx-res h3{font-size:18px!important;margin:8px 0 12px!important}' +
+      '#lx-res .cd{flex:0 0 auto;max-width:78%;scroll-snap-align:start;background:#fff;border-radius:99px;padding:8px 16px 8px 8px;display:flex;align-items:center;gap:10px;text-align:left;box-shadow:0 2px 8px rgba(0,0,0,.06)}' +
+      '#lx-res .cd img{width:44px!important;height:44px!important;border-radius:50%;object-fit:cover}#lx-res .cd p{margin:0;font-size:12.5px;line-height:1.3;color:#333}#lx-res .cd p b{display:block;font-size:11.5px;color:#888;font-weight:500}'
+  };
+  var css = base + (CSS[EST] || CSS.foto);
   function go() {
     var slot = [...document.querySelectorAll('.js-nubesdk-slot')].find(function (e) { return /reseñas/.test((e.innerText || '').slice(0, 80)); });
     if (!slot) return false;
     var st = document.createElement('style'); st.className = 'lx-res-ui'; st.textContent = css; document.head.appendChild(st);
     var w = document.createElement('section'); w.id = 'lx-res';
-    w.innerHTML = '<div class="ki">RESEÑAS REALES</div><h3>Ellas ya las tienen</h3>' +
-      '<p class="rt"><i>★★★★★</i> 4,9 de 5 · 5.699 reseñas</p><div class="tr">' +
-      R.map(function (r) {
-        return '<div class="cd"><img src="' + M + r[0] + '.jpg" alt="Reseña de ' + r[2] + '" loading="lazy"><span class="ch">' + r[3] + '</span>' +
-          '<div class="tx"><div class="q">“</div><p>' + r[1] + '</p><div class="nm"><span>' + r[2] + '</span><i>★★★★★</i></div></div></div>';
-      }).join('') + '</div><div class="dots">' + R.map(function (_, i) { return '<span' + (i ? '' : ' class="on"') + '></span>'; }).join('') + '</div>';
-    var tr = w.querySelector('.tr'), ds = w.querySelectorAll('.dots span');
-    tr.addEventListener('scroll', function () {
-      var k = Math.round(tr.scrollLeft / (tr.scrollWidth - tr.clientWidth) * (ds.length - 1)) || 0;
-      ds.forEach(function (d, i) { d.className = i === k ? 'on' : ''; });
-    }, { passive: true });
+    var cab = '<span class="ki">' + st5 + ' 4,9 de 5 · 5.699 reseñas</span>';
+    var corto = function (t, n) { return t.length > n ? t.slice(0, t.lastIndexOf(' ', n)) + '…' : t; };
+    var cuerpo = '';
+    if (EST === 'texto') {
+      var tit = ['Súper cómodas', 'Llegaron rapidísimo', 'Muy buena terminación', 'Me encantaron', 'Cómodas y lindas', 'Precio y calidad'];
+      cuerpo = '<h3>Lo que dicen <b>ellas</b></h3><div class="tr">' + R.map(function (r, i) {
+        return '<div class="cd">' + st5 + '<div class="t">' + tit[i] + '</div><p>“' + r[1] + '”</p><div class="nm">' + r[2] + ' · ' + r[3] + '</div></div>'; }).join('') + '</div>';
+    } else if (EST === 'destacada') {
+      var r0 = R[0];
+      cuerpo = '<h3>Ellas ya las <b>tienen</b></h3><div class="po"><img src="' + M + R[0][0] + '.jpg" alt=""><img src="' + M + R[1][0] + '.jpg" alt=""><span class="se">+5.000<br>reseñas</span></div>' +
+        '<div class="q">' + st5 + '<div class="t">Súper cómodas</div><p>“' + r0[1] + '”</p><div class="nm">' + r0[2] + ' · ' + r0[3] + '</div></div>';
+    } else if (EST === 'grilla') {
+      cuerpo = '<h3>Ellas ya las <b>tienen</b></h3><div class="gr">' + R.map(function (r) { return '<img src="' + M + r[0] + '.jpg" alt="Foto de ' + r[2] + '">'; }).join('') + '</div>' +
+        '<p class="gq">' + st5 + '<br>“' + R[2][1] + '”<span class="nm">' + R[2][2] + ' · ' + R[2][3] + '</span></p>';
+    } else if (EST === 'tira') {
+      cuerpo = '<h3>Ellas ya las <b>tienen</b></h3><div class="tr">' + R.map(function (r) {
+        return '<div class="cd"><img src="' + M + r[0] + '.jpg" alt=""><p>' + st5 + ' “' + corto(r[1], 46) + '”<b>' + r[2] + '</b></p></div>'; }).join('') + '</div>';
+    } else {
+      cuerpo = '<h3>Ellas ya las <b>tienen</b></h3><div class="tr">' + R.map(function (r) {
+        return '<div class="cd"><img src="' + M + r[0] + '.jpg" alt="Reseña de ' + r[2] + '"><div class="tx"><div class="nm"><span>' + r[2] + '</span>' + st5 + '</div>' +
+          '<div class="vf">✓ ' + r[3].toUpperCase() + '</div><p>' + r[1] + '</p></div></div>'; }).join('') + '</div>';
+    }
+    w.innerHTML = cab + cuerpo;
     slot.parentNode.insertBefore(w, slot);
     slot.style.display = 'none';
     return true;
