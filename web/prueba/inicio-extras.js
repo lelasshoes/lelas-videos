@@ -29,7 +29,7 @@
     + '#lx-talle .tip{display:flex;gap:10px;align-items:flex-start;text-align:left;font-size:13px;color:#333;margin-top:14px;background:#FFF8E6;border-radius:12px;padding:12px 14px}'
     + '#lx-talle .tip svg{flex:0 0 22px}'
     /* preguntas */
-    + '#lx-faq{background:#fff;padding:30px 16px 36px}'
+    + '#lx-faq{background:#fff;padding:30px 16px 8px}'
     + '#lx-faq .w{max-width:720px;margin:0 auto}'
     + '#lx-faq h3{font-size:26px;font-weight:700;text-align:center;margin:0 0 18px}'
     + '#lx-faq h3 b{color:' + R + '}'
@@ -59,7 +59,7 @@
     + '<tr><td>35/36</td><td>23,5 cm</td><td>23 cm</td></tr>'
     + '<tr><td>37/38</td><td>24,5 cm</td><td>24 cm</td></tr>'
     + '<tr><td>39/40</td><td>25,5 cm</td><td>25 cm</td></tr></table>'
-    + '<div class="tip">' + ic('<path d="M12 3v18M8 7h3M8 11h3M8 15h3"/>') + '<span>Medí tu pie del talón a la punta del dedo más largo y compará con la tabla. Las tiras son regulables.</span></div></div>';
+    + '<div class="tip">' + ic('<rect x="2.5" y="8" width="19" height="8" rx="1.5"/><path d="M6.5 8v3M10.5 8v4M14.5 8v3M18.5 8v4"/>') + '<span>Medí tu pie del talón a la punta del dedo más largo y compará con la tabla. Las tiras son regulables.</span></div></div>';
 
   var faq = document.createElement('section'); faq.id = 'lx-faq';
   var Q = [
