@@ -22,7 +22,7 @@
     + '#lx-2x1 h3 b{color:' + R + '}'
     + '#lx-2x1 .s{font-size:14px;color:#555;margin:0 0 18px}'
     + '#lx-2x1 .ps{display:flex;justify-content:center;gap:6px;margin:0 0 20px;flex-wrap:wrap}'
-    + '#lx-2x1 .p{font-size:12px;font-weight:600;background:#F4F4F4;border-radius:99px;padding:7px 12px}'
+    + '#lx-2x1 .p{white-space:nowrap;font-size:12px;font-weight:600;background:#F4F4F4;border-radius:99px;padding:7px 12px}'
     + '#lx-2x1 .p i{font-style:normal;color:' + R + ';margin-right:4px}'
     + '#lx-2x1 .g{display:grid;grid-template-columns:1fr 1fr;gap:12px}'
     + '#lx-2x1 a.c{display:block;background:#F4F4F4;border-radius:16px;overflow:hidden;text-decoration:none;color:inherit;text-align:left}'
@@ -65,11 +65,11 @@
   function armar() {
     box.innerHTML = '<div class="w"><h3>Armá tu <b>2x1</b></h3>'
       + '<p class="s">2 pares por $59 mil. Combiná modelo, color y talle como quieras.</p>'
-      + '<div class="ps"><span class="p"><i>1</i>Elegí 2 pares</span><span class="p"><i>2</i>Sumalos al carrito</span><span class="p"><i>3</i>Pagás $59 mil</span></div>'
+      + '<div class="ps"><span class="p"><i>1</i>Elegí 2 pares</span><span class="p"><i>2</i>Al carrito</span><span class="p"><i>3</i>Pagás $59 mil</span></div>'
       + '<div class="g">' + MOD.map(function (m) {
         var f = foto(m.n);
         return '<a class="c" href="' + m.u + '"><div class="im" style="background-image:url(\'' + f + '\')"></div><div class="tx">'
-          + '<p class="nm">' + m.n + '</p><p class="hm">' + m.h + ' · 4 colores</p>'
+          + '<p class="nm">' + m.n + '</p><p class="hm">' + m.h + '</p>'
           + '<div class="dt">' + m.c.map(function (c) { return '<span title="' + c + '" style="background:' + COL[c] + '"></span>'; }).join('') + '</div>'
           + '<span class="bt">Elegir color y talle</span></div></a>';
       }).join('') + '</div>'
