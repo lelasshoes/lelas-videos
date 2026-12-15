@@ -25,4 +25,28 @@
     return true;
   }
   var n = 0, t = setInterval(function () { if (go() || ++n > 60) clearInterval(t); }, 250);
+
+
+  /* 14/12 v3: sin invierno en el inicio (solo se esconde acá; productos y categorías siguen en Tiendanube) */
+  var inv = /borcego|bota|texana|pantufla|pantubota|impermeable/i;
+  var st2 = document.createElement('style'); st2.textContent = '[id^="ns-section-banners_grid"],[id^="ns-section-featured-categories"]{display:none!important}'; document.head.appendChild(st2);
+  function invierno() {
+    var fc = document.querySelector('[id^="ns-section-featured-categories"]');
+    if (!fc) return false;
+    [...fc.querySelectorAll('a')].forEach(function (a) { if (inv.test(a.textContent)) { var it = a.closest('.swiper-slide') || a.parentElement; it.style.setProperty('display', 'none', 'important'); } });
+    var sw = [...fc.querySelectorAll('*')].find(function (e) { return e.swiper; });
+    if (sw) try { sw.swiper.update(); } catch (e) {}
+    return true;
+  }
+  /* «2x1 en tus fav!» arranca en Ceci y Meli (no se saca ningún producto) */
+  function fav() {
+    var f = document.querySelector('[id^="ns-section-featured_products"]');
+    var sw = f && [...f.querySelectorAll('*')].find(function (e) { return e.swiper; });
+    if (!sw) return false;
+    var nm = [...sw.querySelectorAll('.js-item-product:not(.swiper-slide-duplicate)')].map(function (x) { var e = x.querySelector('.js-item-name'); return e ? e.textContent.trim() : ''; });
+    var k = Math.min.apply(null, ['Ceci', 'Birken Meli'].map(function (x) { var i = nm.indexOf(x); return i < 0 ? 99 : i; }));
+    if (k < 99) try { sw.swiper.slideToLoop ? sw.swiper.slideToLoop(k, 0) : sw.swiper.slideTo(k, 0); } catch (e) {}
+    return true;
+  }
+  var m = 0, t2 = setInterval(function () { var a = invierno(), b = fav(); if ((a && b) || ++m > 60) clearInterval(t2); }, 250);
 })();
